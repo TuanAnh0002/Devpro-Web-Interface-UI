@@ -1,0 +1,392 @@
+/* 
+    light: 300
+    regular: 400
+    medium: 500
+    semibold: 600
+    bold: 700
+*/
+@font-face {
+    /* Dat ten font */
+    font-family: "Poppins";
+    /* Khai bao duong dan den font mong muon */
+    src: url('../fonts/Poppins/Poppins-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url('../fonts/Poppins/Poppins-Bold.ttf');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url('../fonts/Poppins/Poppins-BoldItalic.ttf');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url('../fonts/Poppins/Poppins-SemiBold.ttf');
+    font-weight: 600;
+    font-style: normal;
+}
+
+* {
+    font-family: "Poppins";
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    max-width: 1170px;
+    padding: 0 15px;
+    margin: auto;
+}
+
+.container_header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.top_header {
+    background-color: #000000;
+    padding: 12px 0;
+    color: #FAFAFA;
+}
+
+.top_content {
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 21px;
+    width: calc(100% - 78px);
+    text-align: center;
+}
+
+.top_header a {
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    margin-left: 8px;
+    color: #ffffff;
+}
+
+.language select {
+    border: 0;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    width: 78px;
+    height: 24px;
+}
+
+.language select:focus {
+    outline: unset;
+}
+
+.container_bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 16px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+    line-height: 24px;
+}
+
+.menu {
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    display: flex;
+    /* justify-content: space-between;
+    align-items: center; */
+}
+
+.menu li a {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-decoration: none;
+    color: #000000;
+    margin-right: 48px;
+}
+
+/* Cho phan tu cuoi cung khong margin-right */
+.menu li:last-child a {
+    margin-right: 0;
+}
+
+.menu li a.active {
+    border-bottom: 1px solid #000000;
+}
+
+.content_right {
+    display: flex;
+    align-items: center;
+}
+
+.form_search img {
+    align-items: center;
+}
+
+.form_search {
+    position: relative;
+}
+
+.form_search input {
+    height: 38px;
+    width: 243px;
+    border-radius: 4px;
+    background-color: #F5F5F5;
+    /* De lam gi ??? */
+    box-sizing: border-box;
+    padding: 7px 12px 7px 20px;
+    outline: unset;
+}
+
+.form_search button {
+    position: absolute;
+    left: 207px;
+    top: 7px;
+    border: 0;
+    font-size: 15px;
+    outline: unset;
+}
+
+.form_search i {
+    color: #000000;
+}
+
+.product_favories {
+    font-size: 23px;
+    display: inline-block;
+    margin-right: 24px;
+    margin-left: 24px;
+}
+
+.cart {
+    display: inline-block;
+    font-size: 23px;
+}
+
+main {
+    border-top: 1px solid #000000;
+}
+
+.slider {
+    display: flex;
+    padding-top: 40px;
+}
+
+.menu_left {
+    width: 223px;
+    box-sizing: border-box;
+    padding-right: 16px;
+}
+
+.list_banner {
+    width: calc(100% - 233px);
+    border-left: 1px solid #000000;
+    box-sizing: border-box;
+    padding-left: 45px;
+    position: relative;
+}
+
+.custom-dost-class{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    position: absolute;
+    width: calc(100%-45px);
+    justify-content: center;
+    bottom: 11px;
+    left: 45px;
+}
+
+.custom-dost-class li button{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 0;
+    background-color: #7D8184;
+    box-sizing: border-box;
+    color: #7D8184;
+    overflow: hidden;
+}
+
+.custom-dost-class li {
+    margin-right: 11px;
+}
+
+.custom-dost-class li:last-child{
+    margin-right: 0;
+}
+
+.custom-dost-class li.slick-active button{
+    border: 2px solid #ffffff;
+    background-color: #DB4444;
+    color: #DB4444;
+    width: 14px;
+    height: 14px;
+    
+}
+
+.today{
+    margin-top: 125px;
+}
+.title{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    color: #DB4444;
+    padding-left: 36px;
+    position: relative;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.title::before{
+    content: "";
+    display: block;
+    width: 20px;
+    height: 40px;
+    background-color: #DB4444;
+    border-radius: 4px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.row{
+    margin-top: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.desc{
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 48px;
+    color: #000000;
+    font-family: "Inter";
+    display: flex;
+    align-items: flex-end;
+}
+.desc .countdown div{
+    font-size: 32px;
+    line-height: 30px;
+    font-weight: bold;
+    font-family: "Inter";
+}
+
+.desc .countdown{
+    display: flex;
+    align-items: flex-end;
+    margin-left: 87px;
+
+}
+.desc .countdown div span{
+    font-size: 12px;
+    font-family: "Poppins";
+    font-weight: 500;
+    line-height: 18px;
+}
+.desc .countdown > span {
+    color: #E07575;
+    display: inline-block;
+    margin-left: 17px;
+    margin-right: 17px;
+}
+.list_product{
+    width: 25%;
+    box-sizing: border-box;
+    padding: 0 15px;
+    flex-wrap: wrap;
+    margin-left: -15px;
+    margin-right: -15px;
+}
+.btn-slick {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    text-align: center;
+    background-color: #f5f5f5;
+    border: 0;
+    font-size: 20px;
+}
+
+.img-prd{
+    display: block;
+    position: relative;
+}
+
+.discount{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 55px;
+    height: 26px;
+    border-radius: 4px;
+    background-color: #DB4444;
+    text-align: center;
+    line-height: 26px;
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 400;
+    color: #fafafafa;
+}
+
+.favouries, .view_more {
+    width: 34px;
+    height: 34px;
+    background-color: #ffffff;
+    border-radius: 5%;
+    display: inline-block;
+    text-align: center;
+    line-height: 34px;
+    font-size: 18px;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+.view_more{
+    top: 57px;
+}
+.img-prd button{
+    width: 100%;
+    border: 0;
+    height: 41px;
+    font-size: 16px;
+    line-height: 24px;
+    color: #ffffff;
+    font-weight: 500;
+    position:absolute;
+    bottom: -61px;
+    left: 0;
+    background-color: #000000;
+    z-index: -1;
+    transform: 0.5s;
+    cursor: pointer;
+}
+.content_product{
+    background-color: #ffffff;
+}
+.img-prd:hover button{
+    bottom: 0;
+    z-index: 1;
+}
